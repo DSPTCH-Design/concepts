@@ -15,5 +15,6 @@ Concept websites by DSPTCH Design. Each folder is a standalone static site deplo
 | `vela/` | VELA Aesthetics |
 | `alden-mercer/` | Alden & Mercer |
 | `xenro/` | XENRO Logistics |
+| `jobeh/` | Jobeh Social Services (free homepage lead) |
 
 Each site uses plain HTML, CSS and vanilla JS with no build step. In Netlify, set the base and publish directory to the site's folder.
