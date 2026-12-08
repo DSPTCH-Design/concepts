@@ -71,10 +71,10 @@ h1,h2,h3{margin:0;color:inherit}
 
 /* Steps */
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.step{border-top:3px solid var(--navy);padding-top:28px}
-.step__icon{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:4px;background:var(--blue-tint);margin-bottom:20px}
+.step__head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:16px;border-bottom:3px solid var(--navy);margin-bottom:24px}
+.step__icon{display:flex;flex-shrink:0;align-items:center;justify-content:center;width:52px;height:52px;border-radius:4px;background:var(--blue-tint)}
 .step__icon svg{width:26px;height:26px;stroke:var(--blue)}
-.step__n{margin:0 0 10px;font-size:15px;font-weight:700;color:var(--blue)}
+.step__n{margin:0;font-size:15px;font-weight:700;color:var(--blue)}
 .step h3{font-size:24px;font-weight:700;color:var(--navy);margin-bottom:10px}
 .step p:last-child{margin:0;font-size:17px;line-height:1.55;color:var(--body)}
 
